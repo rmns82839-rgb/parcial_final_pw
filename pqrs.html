@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peticiones, Quejas y Reclamos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Peticiones, Quejas, Reclamos Y Sugerencias</h1>
+        <nav>
+            <a href="menu_principal.html">Volver al Menú</a>
+        </nav>
+    </header>
+    <main class="pqrs-form">
+        <form action="#" method="POST">
+            <label for="tipo">Selecciona el tipo de solicitud:</label>
+            <select id="tipo" name="tipo">
+                <option value="peticion">Petición</option>
+                <option value="queja">Queja</option>
+                <option value="reclamo">Reclamo</option>
+                <option value="sugerencia">sugerencia</option>
+                <option value="felicitaciones">felicitaciones</option>
+            </select>
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensaje">Describe tu solicitud:</label>
+            <textarea id="mensaje" name="mensaje" rows="8" required></textarea>
+
+            <button type="submit">Enviar Solicitud</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 Tienda Online. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
